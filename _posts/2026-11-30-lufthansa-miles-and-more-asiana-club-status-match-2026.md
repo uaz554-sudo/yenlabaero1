@@ -56,7 +56,7 @@ thumbnail: /assets/images/lufthansa-miles-and-more-asiana-club-status-match-2026
 | 費用 | **免費** |
 | 申請期限 | **2026/12/16** |
 | 效期 | **2028/2/28** |
-| 申請方式 | Miles & More 會籍匹配網站，線上驗證，幾分鐘內完成 |
+| 申請方式 | [Miles & More 會籍匹配網站](https://miles-and-more.status2.me/)，選 Asiana Club，線上驗證，幾分鐘內完成 |
 | 同時開放 | 馬來西亞航空會員匹配，到 12/1 |
 
 ## 三、Senator 有什麼？
@@ -92,7 +92,7 @@ thumbnail: /assets/images/lufthansa-miles-and-more-asiana-club-status-match-2026
 ### 消息來源
 
 1. LoyaltyLobby：Lufthansa Miles & More Free Status Match For Asiana Club Members Until December 16, 2026（2026/11/29）
-2. Miles & More 會籍匹配網站
+2. Miles & More：[會籍匹配網站](https://miles-and-more.status2.me/)
 3. 顏究所：[土耳其航空搶韓亞、大韓菁英會員](https://yenlabaero.com/turkish-airlines-status-match-korean-air-asiana-2027)
 4. 顏究所：[大韓、韓亞 12/17 正式合併倒數一個月](https://yenlabaero.com/korean-air-asiana-merger-countdown-synergy-2026)
 
