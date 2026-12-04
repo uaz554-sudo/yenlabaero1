@@ -3,7 +3,7 @@ title: Flying Blue 買哩最高加贈 80%，到 12/21：買 10 萬拿 18 萬哩�
 slug: flying-blue-buy-miles-80-bonus-december-2026
 date: 2026-12-04T16:30:00
 publish_at: 2026-12-05T00:30:00+08:00
-main_category: 哩程
+main_category: 哩程資訊
 sub_category: 天合聯盟
 tags: Flying Blue, 法國航空, 荷蘭皇家航空, 買哩程, points.com, 天合聯盟
 description: Flying Blue 12/1～12/21（歐洲中部時間）買哩程最高加贈 80%：買 4,000～20,000 哩加贈 50%、25,000～45,000 哩加贈 60%、50,000～100,000 哩加贈 80%。買滿 10 萬哩付 3,050 美元，拿到 18 萬哩，每哩約 1.69 美分（約新台幣 0.55 元）。非菁英會員每年最多買 10 萬哩。
@@ -37,7 +37,7 @@ thumbnail: /assets/images/flying-blue-buy-miles-80-bonus-december-2026.jpg
 
 # Flying Blue 買哩最高加贈 80%，到 12/21：買 10 萬拿 18 萬哩，每哩約 1.69 美分（約 0.55 元）
 
-**新聞分類：哩程／天合聯盟**
+**新聞分類：哩程資訊／天合聯盟**
 **發布日期：2026 年 12 月 5 日**
 
 **Flying Blue** 推出買哩程促銷，最高加贈 **80%**，期間是 **12 月 1 日到 12 月 21 日**（歐洲中部時間）。買滿 10 萬哩可以拿到 18 萬哩，每哩約 **1.69 美分**。

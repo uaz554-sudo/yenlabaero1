@@ -3,7 +3,7 @@ title: Flying Blue 12 月獎勵機票 75 折：歐洲飛香港、北京經濟艙
 slug: flying-blue-promo-rewards-december-2026
 date: 2026-12-04T16:25:00
 publish_at: 2026-12-05T00:25:00+08:00
-main_category: 哩程
+main_category: 哩程資訊
 sub_category: 天合聯盟
 tags: Flying Blue, 法國航空, 荷蘭皇家航空, Promo Rewards, 獎勵機票, 商務艙, 天合聯盟
 description: Flying Blue 12 月 Promo Rewards 公布，指定航線 Light 獎勵票 75 折，12/31 前訂、2027/5/31 前出發。亞洲有歐洲－香港、北京經濟艙 22,500 哩，歐洲－新加坡商務艙 63,750 哩，Flying Blue Extra 會員另有首爾、大阪商務艙 63,750 哩。美國－歐洲經濟艙 18,750 哩起、商務艙 45,000 哩起；歐洲短程最低 4,000 哩。
@@ -37,7 +37,7 @@ thumbnail: /assets/images/flying-blue-promo-rewards-december-2026.jpg
 
 # Flying Blue 12 月獎勵機票 75 折：歐洲飛香港、北京經濟艙 22,500 哩，新加坡、首爾、大阪商務艙 63,750 哩，12/31 前訂
 
-**新聞分類：哩程／天合聯盟**
+**新聞分類：哩程資訊／天合聯盟**
 **發布日期：2026 年 12 月 5 日**
 
 **Flying Blue** 公布 **12 月 Promo Rewards**：指定航線 Light 獎勵票打 **75 折**，**12 月 31 日前**訂票、**2027 年 5 月 31 日前**出發。這個月亞洲有香港、北京、新加坡，Flying Blue Extra 會員另有首爾、大阪商務艙。

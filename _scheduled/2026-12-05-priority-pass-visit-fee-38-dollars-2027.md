@@ -3,7 +3,8 @@ title: Priority Pass 2027 年 1/6 起每次使用漲到 38 美元：信用卡附
 slug: priority-pass-visit-fee-38-dollars-2027
 date: 2026-12-04T17:00:00
 publish_at: 2026-12-05T01:00:00+08:00
-main_category: 機場貴賓室
+main_category: 航空資訊
+sub_category: 無聯盟
 tags: Priority Pass, 貴賓室, LoungeKey, 信用卡, Amex 白金卡, 機場貴賓室
 description: Priority Pass 2027/1/6 起每次使用費由 35 美元漲到 38 美元（28 英鎊、35 歐元），信用卡、銀行附贈的會員同行來賓費也跟著漲，LoungeKey 也適用；花旗、UOB 等銀行表示 1/1 起生效。付費方案 Standard Plus 由 329 美元漲到 349 美元，Prestige 由 469 美元漲到 499 美元，且從無限次改成 20 次加 1 位免費來賓。
 social_post: |
@@ -36,7 +37,7 @@ thumbnail: /assets/images/priority-pass-visit-fee-38-dollars-2027.jpg
 
 # Priority Pass 2027 年 1/6 起每次使用漲到 38 美元：信用卡附贈的卡同行來賓也漲，Prestige 無限次改成 20 次
 
-**新聞分類：機場貴賓室**
+**新聞分類：航空資訊／無聯盟**
 **發布日期：2026 年 12 月 5 日**
 
 **Priority Pass** 2027 年 **1 月 6 日**起，每次使用和同行來賓費由 **35 美元漲到 38 美元**。信用卡附贈的 Priority Pass 同行來賓也會跟著漲，付費方案 **Prestige** 更從無限次改成 **20 次**。

@@ -4,7 +4,7 @@ slug: norse-atlantic-asa-bankruptcy-2026
 date: 2026-12-04T16:45:00
 publish_at: 2026-12-05T00:45:00+08:00
 main_category: 航空資訊
-sub_category: 國際航空
+sub_category: 無聯盟
 tags: Norse Atlantic, 挪威大西洋航空, 787, 破產, 廉價航空, 跨大西洋
 description: 挪威長程廉航 Norse Atlantic 母公司 Norse Atlantic ASA 11/30 聲請破產。11/25 公司告知奧斯陸證交所財務危急，當晚停飛所有航班、員工沒領到薪水；11/27 租賃公司終止全部 12 架 787-9 租約，子公司 Norse Atlantic Airways AS 先聲請破產；週末找資金失敗後，母公司也聲請破產。公司把原因歸咎伊朗衝突造成的油價衝擊。
 social_post: |
@@ -36,7 +36,7 @@ thumbnail: /assets/images/norse-atlantic-asa-bankruptcy-2026.jpg
 
 # 挪威大西洋航空 Norse 母公司正式聲請破產：12 架 787 被租賃公司收回，營運 4 年因油價衝擊倒閉
 
-**新聞分類：航空資訊／國際航空**
+**新聞分類：航空資訊／無聯盟**
 **發布日期：2026 年 12 月 5 日**
 
 挪威長程廉價航空 **Norse Atlantic（挪威大西洋航空）**的母公司 **Norse Atlantic ASA** 11 月 30 日正式聲請**破產**。距離公司公告財務危急不到一週，全部 12 架 787 已經被租賃公司收回。
