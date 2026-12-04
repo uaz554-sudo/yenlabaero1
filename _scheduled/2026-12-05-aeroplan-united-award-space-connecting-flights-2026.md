@@ -3,7 +3,7 @@ title: Aeroplan 開放更多聯航獎勵位：接加航或夥伴航班時可訂 
 slug: aeroplan-united-award-space-connecting-flights-2026
 date: 2026-12-04T16:35:00
 publish_at: 2026-12-05T00:35:00+08:00
-main_category: 哩程
+main_category: 哩程資訊
 sub_category: 星空聯盟
 tags: Aeroplan, 加拿大航空, 聯合航空, 長榮航空, 獎勵機票, 星空聯盟
 description: 加航 Aeroplan 12/1 起，行程有接加航或其他夥伴航班時，可以訂聯航一般經濟艙獎勵位（X 艙）以外的 G、K 艙，點數依空位浮動。例如舊金山經西雅圖轉長榮商務艙到台北 101,400 點，比聯航自己的 11 萬哩便宜。只搭聯航的行程仍限 saver 位，2027 年稍後才會開放。
@@ -37,7 +37,7 @@ thumbnail: /assets/images/aeroplan-united-award-space-connecting-flights-2026.jp
 
 # Aeroplan 開放更多聯航獎勵位：接加航或夥伴航班時可訂 G、K 艙，舊金山經西雅圖轉長榮商務艙到台北 101,400 點
 
-**新聞分類：哩程／星空聯盟**
+**新聞分類：哩程資訊／星空聯盟**
 **發布日期：2026 年 12 月 5 日**
 
 **加航 Aeroplan** 12 月 1 日起，可以訂到更多**聯合航空**經濟艙獎勵位：行程有接加航或其他夥伴航班時，除了聯航的 saver 位（X 艙），也可以訂 **G、K 艙**，點數依空位浮動。

@@ -4,7 +4,7 @@ slug: air-cambodia-paris-long-haul-plan-2026
 date: 2026-12-04T17:20:00
 publish_at: 2026-12-05T01:20:00+08:00
 main_category: 航空資訊
-sub_category: 國際航空
+sub_category: 無聯盟
 tags: 柬埔寨航空, Air Cambodia, 巴黎, 金邊, 暹粒, 越南航空, 國際航空
 description: 柬埔寨國家航空 Air Cambodia 研議拓展法語系國家長程航線，包括評估開巴黎航線，可能自己飛，也可能透過合作航空的樞紐轉機，並深化共掛和聯運，目前沒有公布開航時間。2026 年前 10 月載客 75.3 萬人次，是飛柬埔寨航線最多的航空公司。Air Cambodia 前身是 2009 年成立的吳哥航空，2025 年改名。
 social_post: |
@@ -35,7 +35,7 @@ thumbnail: /assets/images/air-cambodia-paris-long-haul-plan-2026.jpg
 
 # 柬埔寨航空研議開巴黎航線：拓展法語系國家長程市場，今年前 10 月載客 75.3 萬人次居柬埔寨航線之冠
 
-**新聞分類：航空資訊／國際航空**
+**新聞分類：航空資訊／無聯盟**
 **發布日期：2026 年 12 月 5 日**
 
 柬埔寨國家航空 **Air Cambodia（柬埔寨航空）**正研議拓展**法語系國家**長程航線，包括評估開**巴黎**航線，目前還沒有公布開航時間。
