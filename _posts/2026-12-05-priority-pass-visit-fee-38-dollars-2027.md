@@ -102,8 +102,7 @@ thumbnail: /assets/images/priority-pass-visit-fee-38-dollars-2027.jpg
 1. Head for Points：Priority Pass Increases Guest Fees（2026/12/1）
 2. Upgraded Points：Priority Pass Membership Changes 2027（2026/12/1）
 3. Mainly Miles：Priority Pass Fee Increase（2026/12/2）
-4. 顏究所：[全球最佳 Priority Pass 貴賓室前 10 名](https://yenlabaero.com/best-priority-pass-lounges-2026)
-5. 顏究所：[桃園機場貴賓室拿下 Priority Pass 大獎](https://yenlabaero.com/taoyuan-airport-lounge-priority-pass-award-2026)
+4. 顏究所：[桃園機場貴賓室拿下 Priority Pass 大獎](https://yenlabaero.com/taoyuan-airport-lounge-priority-pass-award-2026)
 
 _封面照片：桃園機場 The More 貴賓室（Asacyan／[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taiwan_Taoyuan_Aiport_The_More_Premium_Lounge_20130426.jpg)，CC BY-SA 3.0），經裁切。_
 
