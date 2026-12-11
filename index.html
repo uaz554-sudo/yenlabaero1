@@ -245,7 +245,7 @@ layout: null
                     </div>
                     <!-- 文章縮圖 -->
                     {% if hero_post.thumbnail %}
-                    <img src="{{ hero_post.thumbnail }}" alt="{{ hero_post.title }}" class="absolute inset-0 w-full h-full object-cover article-img relative z-10">
+                    <img src="{{ hero_post.thumbnail }}" alt="{{ hero_post.title }}" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover article-img relative z-10">
                     {% endif %}
                     
                     <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/70 to-transparent z-20 pointer-events-none"></div>
@@ -295,7 +295,7 @@ layout: null
                             </div>
                             <!-- 縮圖 -->
                             {% if sub_post.thumbnail %}
-                            <img src="{{ sub_post.thumbnail }}" alt="{{ sub_post.title }}" class="absolute inset-0 w-full h-full object-cover article-img relative z-10">
+                            <img src="{{ sub_post.thumbnail }}" alt="{{ sub_post.title }}" decoding="async" class="absolute inset-0 w-full h-full object-cover article-img relative z-10">
                             {% endif %}
                             
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-20 pointer-events-none"></div>
@@ -329,7 +329,7 @@ layout: null
                 </div>
 
                 <div class="space-y-6">
-                    {% for post in site.posts offset:3 %}
+                    {% for post in site.posts offset:3 limit:30 %}
                     <div class="flex flex-col sm:flex-row gap-6 group bg-white p-4 rounded-xl shadow-sm hover:shadow-md transition-shadow relative">
                         <!-- 連結蓋住全卡片 -->
                         <a href="{{ site.baseurl }}{{ post.url }}" class="absolute inset-0 z-20"></a>
@@ -338,7 +338,7 @@ layout: null
                         <div class="w-full sm:w-1/3 h-48 sm:h-36 rounded-lg overflow-hidden flex-shrink-0 relative bg-gray-50 flex items-center justify-center text-gray-300 border border-gray-100">
                             <i class="fas fa-image text-4xl group-hover:text-brand-gold transition-colors"></i>
                             {% if post.thumbnail %}
-                            <img src="{{ post.thumbnail }}" alt="{{ post.title }}" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 z-10">
+                            <img src="{{ post.thumbnail }}" alt="{{ post.title }}" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 z-10">
                             {% endif %}
                         </div>
                         
@@ -362,6 +362,17 @@ layout: null
                             當您發布超過 3 篇文章後，這裡會顯示更多新聞！
                         </div>
                     {% endfor %}
+                </div>
+
+                <!-- 看更多：舊文章到分類頁看 -->
+                <div class="mt-8 bg-white rounded-xl shadow-sm p-6 text-center">
+                    <p class="text-gray-600 font-bold mb-4">看更多文章</p>
+                    <div class="flex flex-wrap justify-center gap-3">
+                        <a href="{{ site.baseurl }}/aviation.html" class="px-4 py-2 rounded-full bg-brand-blue text-white text-sm font-bold hover:bg-brand-gold hover:text-brand-blue transition-colors">航空資訊</a>
+                        <a href="{{ site.baseurl }}/mileage.html" class="px-4 py-2 rounded-full bg-brand-blue text-white text-sm font-bold hover:bg-brand-gold hover:text-brand-blue transition-colors">哩程資訊</a>
+                        <a href="{{ site.baseurl }}/hotel.html" class="px-4 py-2 rounded-full bg-brand-blue text-white text-sm font-bold hover:bg-brand-gold hover:text-brand-blue transition-colors">飯店資訊</a>
+                        <a href="{{ site.baseurl }}/credit.html" class="px-4 py-2 rounded-full bg-brand-blue text-white text-sm font-bold hover:bg-brand-gold hover:text-brand-blue transition-colors">信用卡</a>
+                    </div>
                 </div>
             </div>
 
