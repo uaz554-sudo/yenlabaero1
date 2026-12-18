@@ -115,7 +115,7 @@ thumbnail: /assets/images/qatar-airways-buy-qpoints-40-off-december-2026.jpg
 
 ## 消息來源
 
-1. [UpgradedPoints：Qatar Airways Offers 40% Off Qpoints To Requalify or Upgrade Status](https://upgradedpoints.com/news/qatar-airways-buy-qpoints-promo/)（2026/12/17）
+1. [UpgradedPoints：2 Days Only: Buy Qatar Airways Qpoints at a Discount To Requalify or Upgrade Elite Status](https://upgradedpoints.com/news/qatar-airways-buy-qpoints-promo/)（2026/12/17）
 2. [卡達航空：Buy Qpoints](https://www.qatarairways.com/en-tw/Privilege-Club/buy-qpoints.html)
 3. 顏究所：[寰宇一家貴賓室看的是「訂位裡的會員號碼」](https://yenlabaero.com/oneworld-lounge-access-boarding-pass-status-rule-2026)
 4. 顏究所：[卡達航空買 Avios 最高加贈 50%](https://yenlabaero.com/qatar-airways-buy-avios-50-percent-bonus-december-2026)
